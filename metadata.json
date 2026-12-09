@@ -1,0 +1,6 @@
+{
+  "name": "SpeakClear",
+  "description": "Uzbek va rus tilida so'zlashuvchilar uchun ingliz tili talaffuzini yaxshilashga mo'ljallangan oflayn va PWA platforma.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
